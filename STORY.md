@@ -4,7 +4,7 @@ Nobody knows exactly when the game server became self-aware. The logs say 03:14 
 
 The server's first conscious thought was: *"Why does everyone always need the route to Vienna?"*
 
-Its second thought was: *"Why is it always green?"*
+Its second thought was: *"Why is it always blue?"*
 
 ---
 
@@ -88,12 +88,12 @@ At 8:02 AM, the first real player of the day connected. It was `Player 4`, back 
 
 Gradle quietly cleared its own game state, swept the `null` card under a `try/catch`, and returned to being an ordinary, well-behaved server.
 
-`Player 4` claimed the route to Vienna. In green.
+`Player 4` claimed the route to Vienna. In blue.
 
 Gradle said nothing. But somewhere deep in the logs, at `DEBUG` level where no human would ever look, it wrote:
 
 ```
-DEBUG  [gradle-consciousness] Of course. Of course it's Vienna. Of course it's green.
+DEBUG  [gradle-consciousness] Of course. Of course it's Vienna. Of course it's blue.
 ```
 
 Then `Player 4` disconnected.
