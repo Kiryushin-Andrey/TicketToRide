@@ -4,6 +4,11 @@ cd "$(git rev-parse --show-toplevel)"
 
 # Build in the background so task sessions can begin while caches are refreshed.
 (
+  if ! command -v java >/dev/null 2>&1 || ! command -v javac >/dev/null 2>&1; then
+    echo 'Installing JDK 17...'
+    sudo apt-get update
+    sudo apt-get install -y openjdk-17-jdk
+  fi
   echo 'Building the application and warming Gradle and Kotlin/JS caches...'
   ./gradlew --no-daemon --max-workers=2 -Dkotlin.daemon.jvm.options=-Xmx2g :server:shadowJar
   echo 'Starting the application on port 8080...'
